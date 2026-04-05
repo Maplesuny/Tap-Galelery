@@ -1,0 +1,5 @@
+- This workspace contains a React frontend and a NestJS backend.
+- Keep changes minimal and consistent with the existing style.
+- Prefer implementing Tap Gallery style mechanics as an image-sampling puzzle.
+- Frontend image sampling should use p5.js unless there is a stronger browser-native reason.
+- Backend should stay API-focused and lightweight.

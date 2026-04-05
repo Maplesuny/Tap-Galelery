@@ -1,0 +1,12 @@
+{
+  "name": "tap-gallery-workspace",
+  "private": true,
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.7.1",
+  "scripts": {
+    "dev:frontend": "pnpm --dir frontend dev",
+    "dev:backend": "pnpm --dir backend start:dev",
+    "build:frontend": "pnpm --dir frontend build",
+    "build:backend": "pnpm --dir backend build"
+  }
+}
